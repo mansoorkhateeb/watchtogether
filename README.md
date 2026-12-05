@@ -131,8 +131,8 @@ watchtogether/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/mansoorkhateeb/watch2gether.git
-cd watch2gether
+git clone https://github.com/mansoorkhateeb/watchtogether.git
+cd watchtogether
 
 # 2. Install all dependencies (root + server + client)
 npm run install:all
@@ -307,8 +307,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 <br />
 
-<a href="https://github.com/mansoorkhateeb/watch2gether/issues">🐛 Report Bug</a>
+<a href="https://github.com/mansoorkhateeb/watchtogether/issues">🐛 Report Bug</a>
 ·
-<a href="https://github.com/mansoorkhateeb/watch2gether/issues">💡 Request Feature</a>
+<a href="https://github.com/mansoorkhateeb/watchtogether/issues">💡 Request Feature</a>
 
 </div>
